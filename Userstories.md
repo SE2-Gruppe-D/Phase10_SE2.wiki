@@ -1,5 +1,7 @@
 1. Als Spieler möchte ich einem Spiel beitreten können / ein neues Spiel erstellen
+
 > > 1.1 Hauptmenü erstellen (Buttons + Optionen + Spielregeln + Credits)
+
 > > 1.2 Serververbindung erstellen
 > > 1.3 Spielfigur wählen
 > > 1.4 Spieler suchen
