@@ -1,5 +1,13 @@
-> > >> Developer> >> >  >Tester> > > >>  >Designer> > > > >QA> > > > >Dokumentation
+**Developer**: Taiga150s , GitHub-Leon
+***
 
-HR:>  Taiga150s>> > >  >melaniehas> > > >LauraL000>> >  GitHub-Leon> > > TwisT8642
+**Tester**: melaniehas , Taiga150s
+***
 
-NR:> GitHub-Leon> > > > Taiga150s> > > > TwisT8642> > >> LauraL000> > > melaniehas
+**Designer**: LauraL000 , TwisT8642
+***
+
+**QA**: GitHub-Leon , LauraL000
+***
+
+**Dokumentation**: TwisT8642 , melaniehas
