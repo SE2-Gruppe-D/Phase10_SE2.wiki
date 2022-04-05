@@ -6,11 +6,9 @@
 
 > > 1.3 Spielfigur wählen
 
-> > 1.4 Spieler suchen
+> > 1.4 Spiel/Spieler suchen
 
-> > 1.5 Spiel suchen
-
-> > 1.6 Spiel erstellen
+> > 1.5 Spiel erstellen
 
 
 2. Als Spieler möchte ich das Spiel spielen können
@@ -19,7 +17,7 @@
 
 > > 2.2 Ziehstapel mischen und verdeckt auf Brett platzieren
 
-> > 2.3 Phase und Aktionsfeld werden angezeigt
+> > 2.3 Phase und Aktionsfeld werden zugewiesen/angezeigt
 
 > > 2.4 Ablagestapel mit Default-Karte offen auf Brett platzieren
 
@@ -33,19 +31,17 @@
 
 > > 2.9 Felder automatisch vorrücken gemäß gewürfelter Augenzahl
 
-> > 2.10 Phase zuweisen / anzeigen
+> > 2.10 Phase beenden durch Ablegen von Karten (Kontrolle Phase korrekt?)
 
-> > 2.11 Phase beenden durch Ablegen von Karten (Kontrolle Phase korrekt?)
+> > 2.11 Rundenende wenn 1 Spieler keine Handkarten mehr hat
 
-> > 2.12 Rundenende wenn 1 Spieler keine Handkarten mehr hat
+> > 2.12 Minuspunkte zählen / addieren / notieren
 
-> > 2.13 Minuspunkte zählen / addieren / notieren
+> > 2.13 Aktion ausführen (korrekte Aktion?)
 
-> > 2.14 Aktion ausführen (korrekte Aktion?)
+> > 2.14 Karten legen
 
-> > 2.15 Karten legen
-
-> > 2.16 Timer pro Zug
+> > 2.15 Timer pro Zug
 
 3. Als Spieler möchte ich das Spiel beenden können
 
