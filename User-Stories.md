@@ -62,39 +62,6 @@
 > > 4.3 Konsequenzen für Schummler/Entlarver (Schummler ertappt: 1 Phase zurücksetzen; falsch beschuldigt: 1 Zug 
 aussetzen)
 
-5. Als Spieler möchte ich auf dem Laufenden gehalten werden
-
-> > 5.1 Automatische Phaseninfo "Du bist jetzt in Phase XY"
-
-> > 5.2 "XY ist am Zug"
-
-> > 5.3 "Deine Zeit läuft ab"
-
-> > 5.4 "Spieler XY hat Phase/Runde beendet"
-
-> > 5.5 "Spieler XY hat das Spiel verlassen"
-
-> > 5.6 "Spieler XY hat das Spiel gewonnen" -> "Winner/Looser"
-
-> > 5.7 "Spieler XY wurde beim Schummeln ertappt"
-
-> > 5.8 "Spieler XY hat Spieler Z falsch beschuldigt"
-
-> > 5.9 "Spieler XY befindet sich in der letzten Phase"
-
-> > 5.10 "Nützliche Hinweise"
-
-6. Als Spieler möchte ich Animationen haben
-
-> > 6.1 Würfelanimation
-
-> > 6.2 Karten austeilen/ziehen/ablegen
-
-> > 6.3 Spielerbewegung -> Felder ziehen nach würfeln
-
-> > 6.4 Ladescreen für Spielsuche
-
-> > 6.5 Win/Loose Animation
 
 
 
